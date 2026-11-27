@@ -8,4 +8,9 @@ JavaFX con FXML, Maven y PostgreSQL.
 - Consulta ../02_Guia para el montaje y los ejercicios.
 - Scripts compartidos en ../sql: no se ejecutan automáticamente desde Java.
 
+
+
+Mi copia de trabajo del repo de Acceso a Datos
+
+
 Docente: José Manuel Villar Ferradal
